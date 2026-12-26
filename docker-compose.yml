@@ -1,0 +1,12 @@
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: tableturn-api
+    ports:
+      - "5000:5000"
+    environment:
+      PORT: 5000
+    restart: unless-stopped
